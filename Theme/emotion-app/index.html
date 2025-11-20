@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emotion Detector</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        #webcam {
+            border: 2px solid #333;
+            border-radius: 8px;
+            margin: 20px auto;
+            display: block;
+        }
+        h2 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h2>Real-time Emotion Detection</h2>
+    <p>Allow camera access to start emotion detection</p>
+    
+    <video id="webcam" width="400" height="300" autoplay muted></video>
+    
+    <div id="status">Loading model...</div>
+    <div id="emotion">Current emotion: <span id="emotion-value">-</span></div>
+
+    <!-- Load TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.9.0/dist/tf.min.js"></script>
+
+    <!-- App logic -->
+    <script src="app.js"></script>
+    
+    <script>
+        // Update UI with emotion predictions
+        chrome.runtime.onMessage.addListener((msg) => {
+            if (msg.type === "EMOTION_UPDATE") {
+                document.getElementById("emotion-value").textContent = msg.emotion;
+                document.getElementById("status").textContent = `Confidence: ${(msg.confidence * 100).toFixed(1)}%`;
+            }
+        });
+    </script>
+</body>
+</html>

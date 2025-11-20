@@ -1,0 +1,37 @@
+{
+  "happy": {
+    "bg": "linear-gradient(120deg,#FFF1A8,#FFD6A5)",
+    "surface": "#FFFDF5",
+    "text": "#1b1b1b",
+    "accent": "#FF6B6B",
+    "note": "Warm, bright yellows/oranges to increase cheerfulness and high arousal (use moderate saturation)."
+  },
+  "sad": {
+    "bg": "linear-gradient(180deg,#143d59,#274c77)",
+    "surface": "#0f2a44",
+    "text": "#eaf6ff",
+    "accent": "#7FB3FF",
+    "note": "Use calming blues and gentle greens to reduce stress and provide soothing contrast."
+  },
+  "neutral": {
+    "bg": "linear-gradient(120deg,#F6FAFF,#EAF4FF)",
+    "surface": "#FFFFFF",
+    "text": "#0b1220",
+    "accent": "#4AA3FF",
+    "note": "Light, bright pastel blues and warm accents to boost positivity without overstimulating."
+  },
+  "angry": {
+    "bg": "linear-gradient(120deg,#FFB3A7,#FF6B6B)",
+    "surface": "#FFF8F6",
+    "text": "#2b0b0b",
+    "accent": "#FF9F1C",
+    "note": "High energy palette; use carefully as it increases arousal."
+  },
+  "surprised": {
+    "bg": "linear-gradient(120deg,#A3FFD9,#A6F3FF)",
+    "surface": "#F7FFFF",
+    "text": "#062D36",
+    "accent": "#FFD166",
+    "note": "Bright aqua/teal + sunny accent for novelty/positive surprise."
+  }
+}

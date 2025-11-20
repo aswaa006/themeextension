@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Emotion Theme Controller</title>
+    <link rel="stylesheet" href="styles/popup.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="title">Emotion Theme Controller</div>
+        <div id="statusDot" class="status-dot off"></div>
+    </div>
+
+    <div class="section">
+        <div class="label">Current Mode:</div>
+        <div id="modeStatus" class="value">Loading...</div>
+    </div>
+
+    <div class="section">
+        <div class="label">Active Emotion:</div>
+        <div id="activeEmotion" class="value">–</div>
+    </div>
+
+    <div class="section">
+        <div class="label">Next Update In:</div>
+        <div id="nextUpdate" class="value">–</div>
+    </div>
+
+    <div class="section toggle-container">
+        <span>Auto Mode</span>
+        <label class="switch">
+            <input type="checkbox" id="autoToggle">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <div id="manualControls" class="manual-section hidden">
+        <div class="sub-title">Manual Theme Selection</div>
+        <div class="button-grid">
+            <button class="theme-btn" data-emotion="happy">Happy</button>
+            <button class="theme-btn" data-emotion="sad">Sad</button>
+            <button class="theme-btn" data-emotion="neutral">Neutral</button>
+            <button class="theme-btn" data-emotion="angry">Angry</button>
+            <button class="theme-btn" data-emotion="surprised">Surprised</button>
+        </div>
+        <button id="resetTheme" class="reset-btn">Reset to Default</button>
+    </div>
+
+    <div class="footer">
+        <button id="openDetector" class="detector-btn">Open Emotion Detector Page</button>
+        <div class="version">v1.0</div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
